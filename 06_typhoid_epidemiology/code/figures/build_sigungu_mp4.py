@@ -1,5 +1,5 @@
 """Build sigungu-level MP4 animation: yearly typhoid crude rate (per 100k) by sigungu, 2001-2024.
-Matches user-uploaded hepatitis_a_crude_rate.mp4 reference style (960x960, 2 fps, discrete bins, white bg)."""
+Animation style: 960x960, 2 fps, discrete bins, white background."""
 import pandas as pd, numpy as np, os, re
 import geopandas as gpd
 import matplotlib.pyplot as plt, matplotlib.colors as mcolors
