@@ -1,0 +1,19 @@
+{
+  "epochs": 40,
+  "device": "mps",
+  "n_train": 452,
+  "n_val": 57,
+  "n_test": 57,
+  "n_external_montgomery": 138,
+  "test_dice": 0.963,
+  "test_dice_pp": 0.9637,
+  "test_iou_pp": 0.9311,
+  "test_dice_min_pp": 0.849,
+  "rsna_fail_rate": 0.0254,
+  "rsna_lung_area_median": {
+    "AP_T0": 0.1945,
+    "AP_T1": 0.1709,
+    "PA_T0": 0.2412,
+    "PA_T1": 0.2151
+  }
+}

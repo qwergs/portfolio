@@ -1,0 +1,14 @@
+pydicom>=2.4
+numpy
+pandas
+matplotlib
+pillow
+scikit-learn
+scipy
+tqdm
+jupyter
+kaggle
+# 2단계부터
+torch
+torchvision
+torchxrayvision   # 4단계 E파트(선택)

@@ -1,0 +1,7 @@
+data/
+outputs/
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.zip
+.DS_Store

@@ -1,0 +1,34 @@
+{
+  "segmentation": {
+    "shenzhen_test_dice": 0.9637,
+    "montgomery_external_dice": 0.9464
+  },
+  "final_model": "폐 모양 가리기",
+  "epochs": 4,
+  "test_auc": 0.8793,
+  "test_auc_ci": "0.869–0.891",
+  "test_auc_AP": 0.8213,
+  "test_auc_PA": 0.8651,
+  "shortcut_view_auc_neg": {
+    "원본": 0.8156,
+    "폐 모양 가리기": 0.8254,
+    "폐 사각형 자르기": 0.8274
+  },
+  "ece_before_after": [
+    0.0267,
+    0.0149
+  ],
+  "temperature": {
+    "원본": 1.05,
+    "폐 모양 가리기": 1.162,
+    "폐 사각형 자르기": 1.146
+  },
+  "xrv_chexpert_zero_shot": {
+    "AUC": 0.7898,
+    "CI": "0.776–0.805",
+    "AP AUC": 0.7071,
+    "PA AUC": 0.7849,
+    "view_auc_neg": 0.691,
+    "neg_ratio": 2.2853
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "epochs": 8,
+  "pretrained": true,
+  "device": "mps",
+  "val_auc": 0.8802,
+  "val_auc_ci": [
+    0.8673,
+    0.8909
+  ],
+  "view_only_auc": 0.7059,
+  "auc_by_view": {
+    "AP": 0.8329,
+    "PA": 0.8528
+  },
+  "threshold": 0.141,
+  "sensitivity": 0.8736,
+  "specificity": 0.7214,
+  "ece": 0.0306,
+  "brier": 0.111,
+  "gradcam_inside_box": 0.2396,
+  "box_area": 0.1127
+}
